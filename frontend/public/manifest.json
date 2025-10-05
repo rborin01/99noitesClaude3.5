@@ -1,0 +1,21 @@
+{
+  "name": "Floresta das 99 Noites: Jurerê",
+  "short_name": "99 Noites",
+  "description": "Um jogo de exploração e aventura em Jurerê",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#242424",
+  "theme_color": "#242424",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

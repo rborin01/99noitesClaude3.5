@@ -1,0 +1,122 @@
+[
+  {
+    "id": "jr-001",
+    "name": "Praia de Jurerê Internacional",
+    "lat": -27.437894,
+    "lng": -48.498745,
+    "category": "praia",
+    "rarity": "comum",
+    "type": "location",
+    "data": {
+      "description": "Praia de águas calmas e areia branca"
+    }
+  },
+  {
+    "id": "jr-002",
+    "name": "Jurerê Open Shopping",
+    "lat": -27.435123,
+    "lng": -48.496234,
+    "category": "shopping",
+    "rarity": "raro",
+    "type": "location",
+    "data": {
+      "description": "Centro comercial a céu aberto"
+    }
+  },
+  {
+    "id": "jr-003",
+    "name": "Praça da Praia",
+    "lat": -27.436789,
+    "lng": -48.497890,
+    "category": "praca",
+    "rarity": "comum",
+    "type": "location",
+    "data": {
+      "description": "Praça central com vista para o mar"
+    }
+  },
+  {
+    "id": "jr-004",
+    "name": "Avenida dos Búzios",
+    "lat": -27.435678,
+    "lng": -48.496789,
+    "category": "avenida",
+    "rarity": "comum",
+    "type": "location",
+    "data": {
+      "description": "Principal avenida comercial"
+    }
+  },
+  {
+    "id": "jr-005",
+    "name": "Calçadão da Praia",
+    "lat": -27.437123,
+    "lng": -48.498234,
+    "category": "calcadao",
+    "rarity": "comum",
+    "type": "location",
+    "data": {
+      "description": "Calçadão à beira-mar"
+    }
+  },
+  {
+    "id": "jr-006",
+    "name": "Parque das Orquídeas",
+    "lat": -27.434567,
+    "lng": -48.495678,
+    "category": "parque",
+    "rarity": "raro",
+    "type": "location",
+    "data": {
+      "description": "Área verde com trilhas e orquídeas"
+    }
+  },
+  {
+    "id": "jr-007",
+    "name": "Píer de Jurerê",
+    "lat": -27.438234,
+    "lng": -48.499345,
+    "category": "pier",
+    "rarity": "epico",
+    "type": "location",
+    "data": {
+      "description": "Píer com vista panorâmica"
+    }
+  },
+  {
+    "id": "jr-008",
+    "name": "Mirante do Sol",
+    "lat": -27.433456,
+    "lng": -48.494567,
+    "category": "mirante",
+    "rarity": "lendario",
+    "type": "location",
+    "data": {
+      "description": "Ponto mais alto com vista 360°"
+    }
+  },
+  {
+    "id": "jr-009",
+    "name": "Quiosque Central",
+    "lat": -27.436234,
+    "lng": -48.497234,
+    "category": "quiosque",
+    "rarity": "comum",
+    "type": "location",
+    "data": {
+      "description": "Quiosque de apoio aos banhistas"
+    }
+  },
+  {
+    "id": "jr-010",
+    "name": "Bosque das Fadas",
+    "lat": -27.434789,
+    "lng": -48.495234,
+    "category": "bosque",
+    "rarity": "epico",
+    "type": "location",
+    "data": {
+      "description": "Área preservada com vegetação nativa"
+    }
+  }
+]
